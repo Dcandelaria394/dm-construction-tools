@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | DM Construction Services | Cape Coral, FL</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --teal:#2aa8a8; --stone:#f5f0eb; --charcoal:#2c2c2c; --mid-gray:#6b6b6b; --white:#ffffff; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'DM Sans',sans-serif; color:var(--charcoal); background:var(--white); }
+    nav { background:var(--white); padding:1.25rem 2rem; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #e8e2da; }
+    .nav-logo { font-family:'Playfair Display',serif; font-size:1.4rem; color:var(--teal); font-weight:700; text-decoration:none; }
+    .nav-logo span { display:block; font-family:'DM Sans',sans-serif; font-size:0.65rem; color:var(--mid-gray); letter-spacing:0.12em; text-transform:uppercase; }
+    .nav-links a { margin-left:2rem; text-decoration:none; color:var(--charcoal); font-size:0.9rem; font-weight:500; }
+    .nav-links a:hover { color:var(--teal); }
+    .nav-cta { background:var(--teal); color:var(--white)!important; padding:0.6rem 1.4rem; border-radius:4px; }
+
+    .page-hero { background:var(--charcoal); padding:5rem 2rem; text-align:center; }
+    .page-hero p { color:var(--teal); font-size:0.75rem; letter-spacing:0.2em; text-transform:uppercase; margin-bottom:0.75rem; }
+    .page-hero h1 { font-family:'Playfair Display',serif; font-size:clamp(2rem,4vw,3rem); color:var(--white); font-weight:600; }
+
+    .about-main { max-width:1100px; margin:0 auto; padding:5rem 2rem; display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center; }
+    .about-text h2 { font-family:'Playfair Display',serif; font-size:2rem; margin-bottom:1.5rem; font-weight:600; line-height:1.3; }
+    .about-text p { color:var(--mid-gray); line-height:1.9; margin-bottom:1.25rem; }
+    .about-text .highlight { color:var(--teal); font-weight:600; }
+    .about-badge { background:var(--stone); padding:2rem; border-radius:8px; border-left:4px solid var(--teal); }
+    .about-badge h3 { font-family:'Playfair Display',serif; font-size:1.2rem; margin-bottom:0.5rem; }
+    .about-badge p { font-size:0.9rem; color:var(--mid-gray); line-height:1.7; }
+    .license-num { font-size:0.8rem; color:var(--teal); font-weight:600; letter-spacing:0.08em; margin-top:0.75rem; }
+
+    .values { background:var(--stone); padding:5rem 2rem; }
+    .values-inner { max-width:1100px; margin:0 auto; }
+    .section-label { color:var(--teal); font-size:0.75rem; letter-spacing:0.2em; text-transform:uppercase; font-weight:500; margin-bottom:0.75rem; }
+    .section-title { font-family:'Playfair Display',serif; font-size:clamp(1.8rem,3vw,2.4rem); margin-bottom:3rem; font-weight:600; }
+    .values-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:2rem; }
+    .value-card { background:var(--white); padding:2rem; border-radius:6px; }
+    .value-num { font-family:'Playfair Display',serif; font-size:2.5rem; color:var(--teal); opacity:0.4; font-weight:700; line-height:1; margin-bottom:0.75rem; }
+    .value-card h3 { font-size:1.05rem; font-weight:600; margin-bottom:0.6rem; }
+    .value-card p { color:var(--mid-gray); font-size:0.9rem; line-height:1.7; }
+
+    .cta-band { background:var(--teal); padding:4rem 2rem; text-align:center; }
+    .cta-band h2 { font-family:'Playfair Display',serif; color:var(--white); font-size:2rem; margin-bottom:1rem; }
+    .cta-band p { color:rgba(255,255,255,0.85); margin-bottom:2rem; }
+    .btn-white { background:var(--white); color:var(--teal); padding:1rem 2.5rem; border-radius:4px; text-decoration:none; font-weight:600; display:inline-block; }
+
+    footer { background:#1a1a1a; padding:2rem; text-align:center; color:#555; font-size:0.8rem; }
+    @media(max-width:768px) { .about-main{grid-template-columns:1fr;} .nav-links{display:none;} }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">DM Construction<span>Services | CGC1535031</span></a>
+  <div class="nav-links">
+    <a href="services-kitchen-bath.html">Kitchen & Bath</a>
+    <a href="services-whole-home.html">Whole Home</a>
+    <a href="services-outdoor.html">Outdoor Living</a>
+    <a href="services-design-build.html">Design-Build</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="nav-cta">Free Consultation</a>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <p>Our Story</p>
+  <h1>Built on Accountability.<br>Driven by Craft.</h1>
+</div>
+
+<div class="about-main">
+  <div class="about-text">
+    <h2>Not Just Another<br>Contractor.</h2>
+    <p>DM Construction Services was built on a simple premise: homeowners deserve a contractor who shows up, communicates clearly, and delivers exactly what they promised — without the runaround.</p>
+    <p><span class="highlight">David Candelaria</span> founded DM Construction with a Florida Certified General Contractor license and a commitment to building the kind of company he'd want to hire himself. Every project runs through David personally — from the first site walk to the final inspection.</p>
+    <p>We specialize in the projects most contractors avoid: full gut remodels, design-build additions, and high-finish kitchen and bath renovations where the details actually matter. Our clients are homeowners who care about quality and value transparency over the lowest bid.</p>
+    <p>We serve Southwest Florida — Cape Coral, Bonita Springs, Naples, and the surrounding communities — with a team of trusted subcontractors who've earned our recommendation job after job.</p>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:1.5rem;">
+    <div class="about-badge">
+      <h3>Florida Certified General Contractor</h3>
+      <p>Licensed, insured, and fully compliant with Florida Building Code. We pull permits, work with inspectors, and protect our clients at every phase.</p>
+      <p class="license-num">License: CGC1535031</p>
+    </div>
+    <div class="about-badge">
+      <h3>Southwest Florida Roots</h3>
+      <p>We know the SW Florida market, the climate challenges, and the building standards specific to Lee and Collier County. No out-of-town crews learning on your job.</p>
+    </div>
+    <div class="about-badge">
+      <h3>Boutique. On Purpose.</h3>
+      <p>We don't chase volume. We take on select projects and treat each one with the attention it deserves. You'll never feel like a number.</p>
+    </div>
+  </div>
+</div>
+
+<section class="values">
+  <div class="values-inner">
+    <p class="section-label">How We Operate</p>
+    <h2 class="section-title">The DM Standard</h2>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="value-num">01</div>
+        <h3>Transparency First</h3>
+        <p>Detailed scopes, clear contracts, and honest conversations about budget before the first hammer swings. No hidden costs, no bait-and-switch.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-num">02</div>
+        <h3>We Show Up</h3>
+        <p>You'll never wonder what's happening on your job. Daily photo updates via CompanyCam and direct communication every step of the way.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-num">03</div>
+        <h3>One Point of Contact</h3>
+        <p>David runs the job. Not a project manager you've never met, not a rotating crew. One person accountable for everything.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-num">04</div>
+        <h3>Built to Last</h3>
+        <p>We use quality materials, licensed subcontractors, and proper permitting. Because shortcuts cost homeowners money — and us our reputation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <h2>Work With People Who Care</h2>
+  <p>Schedule a free consultation and see for yourself why DM Construction is different.</p>
+  <a href="contact.html" class="btn-white">Let's Talk</a>
+</section>
+
+<footer>© 2026 DM Construction Services LLC | CGC1535031 | Cape Coral, FL 33904</footer>
+</body>
+</html>

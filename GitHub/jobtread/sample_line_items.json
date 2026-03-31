@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Demo — Existing Kitchen",
+    "group": "Demolition",
+    "subgroup": "Labor",
+    "cost_type": "subcontractor",
+    "quantity": 1,
+    "unit": "LS",
+    "unit_cost": 1200.00,
+    "unit_price": 1714.29,
+    "notes": "Full demo including cabinets, countertops, flooring, and drywall prep"
+  },
+  {
+    "name": "Debris Removal & Dumpster",
+    "group": "Demolition",
+    "subgroup": "Labor",
+    "cost_type": "subcontractor",
+    "quantity": 1,
+    "unit": "LS",
+    "unit_cost": 650.00,
+    "unit_price": 928.57,
+    "notes": ""
+  },
+  {
+    "name": "Rough Plumbing",
+    "group": "Plumbing",
+    "subgroup": "Labor",
+    "cost_type": "subcontractor",
+    "quantity": 1,
+    "unit": "LS",
+    "unit_cost": 2800.00,
+    "unit_price": 4000.00,
+    "notes": "Relocate sink drain, add dishwasher line, ice maker stub-out"
+  },
+  {
+    "name": "Finish Plumbing",
+    "group": "Plumbing",
+    "subgroup": "Labor",
+    "cost_type": "subcontractor",
+    "quantity": 1,
+    "unit": "LS",
+    "unit_cost": 1400.00,
+    "unit_price": 2000.00,
+    "notes": "Install faucet, disposal, dishwasher connection"
+  },
+  {
+    "name": "Rough Electrical",
+    "group": "Electrical",
+    "subgroup": "Labor",
+    "cost_type": "subcontractor",
+    "quantity": 1,
+    "unit": "LS",
+    "unit_cost": 2200.00,
+    "unit_price": 3142.86,
+    "notes": "Add dedicated circuits, recessed can rough-in, under-cabinet rough"
+  },
+  {
+    "name": "Finish Electrical",
+    "group": "Electrical",
+    "subgroup": "Labor",
+    "cost_type": "subcontractor",
+    "quantity": 1,
+    "unit": "LS",
+    "unit_cost": 1100.00,
+    "unit_price": 1571.43,
+    "notes": "Install fixtures, outlets, switches, under-cabinet lights"
+  },
+  {
+    "name": "Cabinetry — Semi-Custom",
+    "group": "Cabinets & Millwork",
+    "subgroup": "Material",
+    "cost_type": "materials",
+    "quantity": 1,
+    "unit": "LS",
+    "unit_cost": 8500.00,
+    "unit_price": 12142.86,
+    "notes": "KraftMaid or equivalent; includes hardware allowance"
+  },
+  {
+    "name": "Cabinet Installation",
+    "group": "Cabinets & Millwork",
+    "subgroup": "Labor",
+    "cost_type": "subcontractor",
+    "quantity": 1,
+    "unit": "LS",
+    "unit_cost": 1800.00,
+    "unit_price": 2571.43,
+    "notes": ""
+  },
+  {
+    "name": "Countertops — Quartz",
+    "group": "Countertops",
+    "subgroup": "Material",
+    "cost_type": "materials",
+    "quantity": 45,
+    "unit": "SF",
+    "unit_cost": 52.00,
+    "unit_price": 74.29,
+    "notes": "Includes fabrication and installation; edge profile TBD"
+  },
+  {
+    "name": "Tile Backsplash — Material",
+    "group": "Tile",
+    "subgroup": "Material",
+    "cost_type": "materials",
+    "quantity": 32,
+    "unit": "SF",
+    "unit_cost": 8.50,
+    "unit_price": 12.14,
+    "notes": "Client allowance: $8.50/SF material"
+  },
+  {
+    "name": "Tile Backsplash — Labor",
+    "group": "Tile",
+    "subgroup": "Labor",
+    "cost_type": "subcontractor",
+    "quantity": 32,
+    "unit": "SF",
+    "unit_cost": 12.00,
+    "unit_price": 17.14,
+    "notes": "Includes thinset, grout, installation"
+  },
+  {
+    "name": "Drywall Repair & Texture",
+    "group": "Drywall",
+    "subgroup": "Labor",
+    "cost_type": "subcontractor",
+    "quantity": 1,
+    "unit": "LS",
+    "unit_cost": 900.00,
+    "unit_price": 1285.71,
+    "notes": "Match existing orange peel texture"
+  },
+  {
+    "name": "Paint — Kitchen & Adjacent Areas",
+    "group": "Paint",
+    "subgroup": "Labor",
+    "cost_type": "subcontractor",
+    "quantity": 1,
+    "unit": "LS",
+    "unit_cost": 1200.00,
+    "unit_price": 1714.29,
+    "notes": "2 coats walls, 1 coat ceiling, client selects Sherwin-Williams color"
+  },
+  {
+    "name": "Commission — Administrative",
+    "group": "Administrative",
+    "subgroup": "Labor",
+    "cost_type": "subcontractor",
+    "quantity": 1,
+    "unit": "LS",
+    "unit_cost": 2761.29,
+    "unit_price": 3944.71,
+    "notes": "Sales commission baked into job cost per DM standard formula"
+  }
+]

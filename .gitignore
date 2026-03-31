@@ -1,0 +1,58 @@
+# DM Construction Tools — .gitignore
+# ─────────────────────────────────────────────────────────────────────────────
+# NEVER commit API keys, credentials, or sensitive client data.
+
+# ── Environment & Credentials ─────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*_local.py
+*_local.js
+secrets.json
+credentials.json
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+*.egg-info/
+dist/
+build/
+
+# ── Node.js ───────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ── OS Files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ── Output Files (generated, don't commit) ────────────────────────────────────
+*.csv
+!sample_line_items.csv      # Keep the sample as reference
+snapshot_*.csv
+decisions_*.csv
+review_*.csv
+
+# ── Client Data ───────────────────────────────────────────────────────────────
+# Never commit real client files, estimates, or financial data
+BofA_*.xlsx
+BofA_*.csv
+*_export.csv
+*_categorization*.xlsx
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.code-workspace

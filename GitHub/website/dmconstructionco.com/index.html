@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DM Construction Services | Cape Coral, FL | CGC1535031</title>
+  <meta name="description" content="DM Construction Services — Southwest Florida's premier residential remodeling and design-build contractor. Kitchen, bath, whole home, outdoor living. Cape Coral, Bonita Springs, Naples." />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --teal: #2aa8a8;
+      --teal-dark: #228f8f;
+      --stone: #f5f0eb;
+      --charcoal: #2c2c2c;
+      --mid-gray: #6b6b6b;
+      --white: #ffffff;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'DM Sans', sans-serif; color: var(--charcoal); background: var(--white); }
+
+    /* NAV */
+    nav { background: var(--white); padding: 1.25rem 2rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e8e2da; position: sticky; top: 0; z-index: 100; }
+    .nav-logo { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--teal); font-weight: 700; text-decoration: none; }
+    .nav-logo span { display: block; font-family: 'DM Sans', sans-serif; font-size: 0.65rem; color: var(--mid-gray); letter-spacing: 0.12em; text-transform: uppercase; font-weight: 400; }
+    .nav-links a { margin-left: 2rem; text-decoration: none; color: var(--charcoal); font-size: 0.9rem; font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--teal); }
+    .nav-cta { background: var(--teal); color: var(--white) !important; padding: 0.6rem 1.4rem; border-radius: 4px; }
+    .nav-cta:hover { background: var(--teal-dark) !important; color: var(--white) !important; }
+
+    /* HERO */
+    .hero { background: var(--charcoal); min-height: 88vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 4rem 2rem; position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(42,168,168,0.15) 0%, rgba(0,0,0,0) 60%); }
+    .hero-content { position: relative; z-index: 1; max-width: 780px; }
+    .hero-eyebrow { color: var(--teal); font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; margin-bottom: 1.25rem; }
+    .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.4rem, 5vw, 4rem); color: var(--white); line-height: 1.15; margin-bottom: 1.5rem; font-weight: 600; }
+    .hero p { color: #c0bab3; font-size: 1.1rem; line-height: 1.8; margin-bottom: 2.5rem; font-weight: 300; max-width: 580px; margin-left: auto; margin-right: auto; }
+    .btn-primary { background: var(--teal); color: var(--white); padding: 1rem 2.5rem; border-radius: 4px; text-decoration: none; font-weight: 600; font-size: 0.95rem; display: inline-block; transition: background 0.2s; margin-right: 1rem; }
+    .btn-primary:hover { background: var(--teal-dark); }
+    .btn-outline { border: 1.5px solid rgba(255,255,255,0.4); color: var(--white); padding: 1rem 2.5rem; border-radius: 4px; text-decoration: none; font-weight: 500; font-size: 0.95rem; display: inline-block; transition: border-color 0.2s; }
+    .btn-outline:hover { border-color: var(--teal); color: var(--teal); }
+
+    /* SERVICES */
+    .services { padding: 5rem 2rem; background: var(--stone); }
+    .section-label { text-align: center; color: var(--teal); font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; margin-bottom: 0.75rem; }
+    .section-title { text-align: center; font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3vw, 2.6rem); color: var(--charcoal); margin-bottom: 1rem; font-weight: 600; }
+    .section-sub { text-align: center; color: var(--mid-gray); max-width: 560px; margin: 0 auto 3.5rem; line-height: 1.8; font-size: 1rem; }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; max-width: 1100px; margin: 0 auto; }
+    .service-card { background: var(--white); padding: 2.5rem 2rem; border-radius: 6px; transition: transform 0.2s, box-shadow 0.2s; cursor: pointer; }
+    .service-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.08); }
+    .service-icon { width: 48px; height: 48px; background: rgba(42,168,168,0.1); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; }
+    .service-icon svg { width: 24px; height: 24px; stroke: var(--teal); fill: none; stroke-width: 1.8; }
+    .service-card h3 { font-family: 'Playfair Display', serif; font-size: 1.2rem; margin-bottom: 0.75rem; color: var(--charcoal); }
+    .service-card p { color: var(--mid-gray); font-size: 0.9rem; line-height: 1.7; }
+    .service-link { display: inline-block; margin-top: 1.25rem; color: var(--teal); font-size: 0.85rem; font-weight: 600; text-decoration: none; }
+    .service-link:hover { text-decoration: underline; }
+
+    /* WHY DM */
+    .why { padding: 5rem 2rem; background: var(--white); }
+    .why-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .why-text h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3vw, 2.4rem); margin-bottom: 1.25rem; font-weight: 600; }
+    .why-text p { color: var(--mid-gray); line-height: 1.9; margin-bottom: 1rem; }
+    .why-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .stat { background: var(--stone); padding: 1.75rem; border-radius: 6px; text-align: center; }
+    .stat-number { font-family: 'Playfair Display', serif; font-size: 2.2rem; color: var(--teal); font-weight: 700; }
+    .stat-label { font-size: 0.82rem; color: var(--mid-gray); margin-top: 0.25rem; }
+
+    /* PROCESS */
+    .process { padding: 5rem 2rem; background: var(--charcoal); }
+    .process .section-title { color: var(--white); }
+    .process .section-sub { color: #9b9490; }
+    .process .section-label { color: var(--teal); }
+    .process-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; max-width: 1000px; margin: 0 auto; }
+    .step { text-align: center; padding: 1.5rem; }
+    .step-num { width: 52px; height: 52px; border-radius: 50%; background: rgba(42,168,168,0.15); border: 1.5px solid var(--teal); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.25rem; font-family: 'Playfair Display', serif; font-size: 1.3rem; color: var(--teal); font-weight: 600; }
+    .step h4 { color: var(--white); font-size: 1rem; margin-bottom: 0.5rem; font-weight: 600; }
+    .step p { color: #9b9490; font-size: 0.85rem; line-height: 1.7; }
+
+    /* CTA BAND */
+    .cta-band { background: var(--teal); padding: 4rem 2rem; text-align: center; }
+    .cta-band h2 { font-family: 'Playfair Display', serif; color: var(--white); font-size: clamp(1.8rem, 3vw, 2.4rem); margin-bottom: 1rem; }
+    .cta-band p { color: rgba(255,255,255,0.85); margin-bottom: 2rem; font-size: 1rem; }
+    .btn-white { background: var(--white); color: var(--teal); padding: 1rem 2.5rem; border-radius: 4px; text-decoration: none; font-weight: 600; font-size: 0.95rem; display: inline-block; transition: opacity 0.2s; }
+    .btn-white:hover { opacity: 0.9; }
+
+    /* FOOTER */
+    footer { background: #1a1a1a; padding: 3rem 2rem; }
+    .footer-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; }
+    .footer-brand p { color: #888; font-size: 0.85rem; line-height: 1.8; margin-top: 0.75rem; }
+    .footer-col h4 { color: var(--teal); font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 1rem; }
+    .footer-col a { display: block; color: #888; text-decoration: none; font-size: 0.85rem; margin-bottom: 0.5rem; transition: color 0.2s; }
+    .footer-col a:hover { color: var(--white); }
+    .footer-bottom { border-top: 1px solid #2a2a2a; margin-top: 2.5rem; padding-top: 1.5rem; text-align: center; color: #555; font-size: 0.8rem; }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .why-inner { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    DM Construction
+    <span>Services | CGC1535031</span>
+  </a>
+  <div class="nav-links">
+    <a href="services-kitchen-bath.html">Kitchen & Bath</a>
+    <a href="services-whole-home.html">Whole Home</a>
+    <a href="services-outdoor.html">Outdoor Living</a>
+    <a href="services-design-build.html">Design-Build</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="nav-cta">Free Consultation</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <p class="hero-eyebrow">Southwest Florida's Design-Build Specialists</p>
+    <h1>Transform Your Home.<br>Elevate Your Life.</h1>
+    <p>DM Construction delivers premium kitchen, bath, and whole-home remodels across Cape Coral, Bonita Springs, and Naples — with the craftsmanship and transparency you deserve.</p>
+    <a href="contact.html" class="btn-primary">Get a Free Consultation</a>
+    <a href="services-design-build.html" class="btn-outline">Our Process</a>
+  </div>
+</section>
+
+<section class="services">
+  <p class="section-label">What We Build</p>
+  <h2 class="section-title">Signature Services</h2>
+  <p class="section-sub">From concept to completion, we handle every phase of your project with a single point of accountability.</p>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <h3>Kitchen & Bath</h3>
+      <p>Complete remodels from layout redesign through final fixtures. Custom cabinets, tile work, plumbing, electrical — all under one contract.</p>
+      <a href="services-kitchen-bath.html" class="service-link">Learn more →</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </div>
+      <h3>Whole Home Remodel</h3>
+      <p>Full-scope renovation from structural changes to interior finishes. We coordinate every trade so you don't have to manage the chaos.</p>
+      <a href="services-whole-home.html" class="service-link">Learn more →</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+      </div>
+      <h3>Outdoor Living</h3>
+      <p>Custom patio roofs, outdoor kitchens, and living spaces built for the Southwest Florida lifestyle — engineered to last in our climate.</p>
+      <a href="services-outdoor.html" class="service-link">Learn more →</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      </div>
+      <h3>Design-Build</h3>
+      <p>One team, one contract, one vision. Our design-build process eliminates miscommunication and keeps your project on budget and on time.</p>
+      <a href="services-design-build.html" class="service-link">Learn more →</a>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="why-inner">
+    <div class="why-text">
+      <h2>Built Different.<br>By Design.</h2>
+      <p>DM Construction isn't a volume builder chasing the next job. We're a boutique design-build firm that takes on select projects — and treats each one like it's the only one.</p>
+      <p>David Candelaria leads every project personally, from the first walkthrough through the final punch list. You'll never wonder who's running your job.</p>
+      <p>We serve Lee County, Collier County, Bonita Springs, and Naples with a licensed, insured team that shows up when we say we will.</p>
+    </div>
+    <div class="why-stats">
+      <div class="stat">
+        <div class="stat-number">CGC</div>
+        <div class="stat-label">Florida Certified<br>General Contractor</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">SW FL</div>
+        <div class="stat-label">Lee & Collier<br>County Market</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">Transparent<br>Pricing</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">1 POC</div>
+        <div class="stat-label">Single Point<br>of Contact</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process">
+  <p class="section-label">How It Works</p>
+  <h2 class="section-title">Our Process</h2>
+  <p class="section-sub">We've built a system that makes remodeling predictable — because surprises belong at the beach, not on your job site.</p>
+  <div class="process-steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <h4>Consultation</h4>
+      <p>Free site visit to understand your vision, scope, and budget range.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <h4>Design & Estimate</h4>
+      <p>Detailed scope, selections, and transparent fixed-price proposal.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <h4>Pre-Construction</h4>
+      <p>Permits pulled, materials ordered, subs scheduled before demo begins.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <h4>Build</h4>
+      <p>Daily updates, CompanyCam photo logs, and proactive communication throughout.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">5</div>
+      <h4>Final Walkthrough</h4>
+      <p>We don't call it done until you're genuinely happy with the result.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <h2>Ready to Start Your Project?</h2>
+  <p>Let's talk through your vision. Consultations are free, and we'll give you a straight answer on scope and budget.</p>
+  <a href="contact.html" class="btn-white">Schedule a Free Consultation</a>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="font-family:'Playfair Display',serif;color:#2aa8a8;font-size:1.2rem;font-weight:700;">DM Construction Services</div>
+      <p>CGC1535031 | 3515 Del Prado Blvd S<br>Cape Coral, FL 33904<br>Serving Lee & Collier County</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="services-kitchen-bath.html">Kitchen & Bath</a>
+      <a href="services-whole-home.html">Whole Home</a>
+      <a href="services-outdoor.html">Outdoor Living</a>
+      <a href="services-design-build.html">Design-Build</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="about.html">About DM</a>
+      <a href="contact.html">Contact</a>
+      <a href="transformations.html">Transformations</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 DM Construction Services LLC | CGC1535031 | All Rights Reserved
+  </div>
+</footer>
+
+</body>
+</html>

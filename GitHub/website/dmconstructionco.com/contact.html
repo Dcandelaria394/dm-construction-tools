@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | DM Construction Services | Cape Coral, FL</title>
+  <meta name="description" content="Schedule a free consultation with DM Construction Services. Serving Cape Coral, Bonita Springs, Naples, and all of Lee and Collier County." />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --teal:#2aa8a8; --teal-dark:#228f8f; --stone:#f5f0eb; --charcoal:#2c2c2c; --mid-gray:#6b6b6b; --white:#ffffff; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'DM Sans',sans-serif; color:var(--charcoal); background:var(--white); }
+    nav { background:var(--white); padding:1.25rem 2rem; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #e8e2da; }
+    .nav-logo { font-family:'Playfair Display',serif; font-size:1.4rem; color:var(--teal); font-weight:700; text-decoration:none; }
+    .nav-logo span { display:block; font-family:'DM Sans',sans-serif; font-size:0.65rem; color:var(--mid-gray); letter-spacing:0.12em; text-transform:uppercase; }
+    .nav-links a { margin-left:2rem; text-decoration:none; color:var(--charcoal); font-size:0.9rem; font-weight:500; }
+    .nav-links a:hover { color:var(--teal); }
+    .nav-cta { background:var(--teal); color:var(--white)!important; padding:0.6rem 1.4rem; border-radius:4px; }
+
+    .page-hero { background:var(--stone); padding:4rem 2rem; text-align:center; }
+    .page-hero p { color:var(--teal); font-size:0.75rem; letter-spacing:0.2em; text-transform:uppercase; font-weight:500; margin-bottom:0.75rem; }
+    .page-hero h1 { font-family:'Playfair Display',serif; font-size:clamp(2rem,4vw,3rem); color:var(--charcoal); font-weight:600; }
+
+    .contact-section { padding:5rem 2rem; max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:start; }
+    .contact-info h2 { font-family:'Playfair Display',serif; font-size:1.8rem; margin-bottom:1rem; font-weight:600; }
+    .contact-info p { color:var(--mid-gray); line-height:1.9; margin-bottom:2rem; }
+    .contact-detail { display:flex; align-items:flex-start; gap:1rem; margin-bottom:1.5rem; }
+    .contact-detail svg { width:20px; height:20px; stroke:var(--teal); fill:none; stroke-width:1.8; flex-shrink:0; margin-top:2px; }
+    .contact-detail-text strong { display:block; font-size:0.85rem; color:var(--charcoal); margin-bottom:0.15rem; }
+    .contact-detail-text span { font-size:0.9rem; color:var(--mid-gray); }
+
+    .contact-form { background:var(--stone); padding:2.5rem; border-radius:8px; }
+    .contact-form h3 { font-family:'Playfair Display',serif; font-size:1.4rem; margin-bottom:1.75rem; font-weight:600; }
+    .form-group { margin-bottom:1.25rem; }
+    .form-group label { display:block; font-size:0.82rem; font-weight:600; color:var(--charcoal); margin-bottom:0.4rem; letter-spacing:0.04em; text-transform:uppercase; }
+    .form-group input, .form-group select, .form-group textarea {
+      width:100%; padding:0.85rem 1rem; border:1.5px solid #ddd8d0; border-radius:4px;
+      font-family:'DM Sans',sans-serif; font-size:0.95rem; color:var(--charcoal);
+      background:var(--white); transition:border-color 0.2s; outline:none;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color:var(--teal); }
+    .form-group textarea { resize:vertical; min-height:120px; }
+    .form-row { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+    .btn-submit { width:100%; background:var(--teal); color:var(--white); border:none; padding:1rem; border-radius:4px; font-family:'DM Sans',sans-serif; font-size:1rem; font-weight:600; cursor:pointer; transition:background 0.2s; margin-top:0.5rem; }
+    .btn-submit:hover { background:var(--teal-dark); }
+    .form-note { font-size:0.78rem; color:var(--mid-gray); text-align:center; margin-top:1rem; }
+
+    .service-area { padding:4rem 2rem; background:var(--charcoal); text-align:center; }
+    .service-area h2 { font-family:'Playfair Display',serif; color:var(--white); font-size:1.8rem; margin-bottom:1rem; }
+    .service-area p { color:#9b9490; max-width:600px; margin:0 auto; line-height:1.8; }
+    .area-tags { display:flex; flex-wrap:wrap; justify-content:center; gap:0.75rem; margin-top:2rem; }
+    .area-tag { background:rgba(42,168,168,0.15); border:1px solid rgba(42,168,168,0.3); color:var(--teal); padding:0.5rem 1.25rem; border-radius:20px; font-size:0.85rem; font-weight:500; }
+
+    footer { background:#1a1a1a; padding:2rem; text-align:center; color:#555; font-size:0.8rem; }
+
+    @media(max-width:768px) {
+      .contact-section { grid-template-columns:1fr; }
+      .form-row { grid-template-columns:1fr; }
+      .nav-links { display:none; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">DM Construction<span>Services | CGC1535031</span></a>
+  <div class="nav-links">
+    <a href="services-kitchen-bath.html">Kitchen & Bath</a>
+    <a href="services-whole-home.html">Whole Home</a>
+    <a href="services-outdoor.html">Outdoor Living</a>
+    <a href="services-design-build.html">Design-Build</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="nav-cta">Free Consultation</a>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <p>Get Started</p>
+  <h1>Let's Talk About Your Project</h1>
+</div>
+
+<div class="contact-section">
+  <div class="contact-info">
+    <h2>A Free Conversation<br>That Could Change Everything</h2>
+    <p>We know how overwhelming a remodel can feel before you even start. Our first call is pressure-free — we listen to your vision, give you an honest sense of scope and budget, and help you decide if DM Construction is the right fit.</p>
+    <p>No sales pitch. No fake urgency. Just straight answers from someone who's done this hundreds of times.</p>
+
+    <div class="contact-detail">
+      <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <div class="contact-detail-text">
+        <strong>Office Location</strong>
+        <span>3515 Del Prado Blvd S<br>Cape Coral, FL 33904</span>
+      </div>
+    </div>
+    <div class="contact-detail">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.59 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.59a16 16 0 0 0 6 6l.89-.89a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16z"/></svg>
+      <div class="contact-detail-text">
+        <strong>Phone</strong>
+        <span>Call or text — we respond fast</span>
+      </div>
+    </div>
+    <div class="contact-detail">
+      <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      <div class="contact-detail-text">
+        <strong>Email</strong>
+        <span>info@dmconstructionco.com</span>
+      </div>
+    </div>
+    <div class="contact-detail">
+      <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      <div class="contact-detail-text">
+        <strong>Response Time</strong>
+        <span>We reply within 1 business day — usually same day</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-form">
+    <h3>Schedule Your Free Consultation</h3>
+    <div class="form-row">
+      <div class="form-group">
+        <label>First Name</label>
+        <input type="text" placeholder="David" />
+      </div>
+      <div class="form-group">
+        <label>Last Name</label>
+        <input type="text" placeholder="Smith" />
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Phone Number</label>
+      <input type="tel" placeholder="(239) 555-0100" />
+    </div>
+    <div class="form-group">
+      <label>Email Address</label>
+      <input type="email" placeholder="you@example.com" />
+    </div>
+    <div class="form-group">
+      <label>Project Type</label>
+      <select>
+        <option value="">Select a project type...</option>
+        <option>Kitchen Remodel</option>
+        <option>Bathroom Remodel</option>
+        <option>Whole Home Remodel</option>
+        <option>Room Addition</option>
+        <option>Outdoor Living / Patio</option>
+        <option>Design-Build (New Construction)</option>
+        <option>Other / Not Sure Yet</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Project Address</label>
+      <input type="text" placeholder="City or neighborhood is fine" />
+    </div>
+    <div class="form-group">
+      <label>Tell Us About Your Project</label>
+      <textarea placeholder="What are you looking to do? Budget range? Timeline? Anything helps."></textarea>
+    </div>
+    <button class="btn-submit">Request My Free Consultation</button>
+    <p class="form-note">We'll reach out within 1 business day. No spam, ever.</p>
+  </div>
+</div>
+
+<section class="service-area">
+  <h2>Our Service Area</h2>
+  <p>We serve all of Southwest Florida — from Cape Coral to Marco Island. If you're in Lee or Collier County, we've got you covered.</p>
+  <div class="area-tags">
+    <span class="area-tag">Cape Coral</span>
+    <span class="area-tag">Fort Myers</span>
+    <span class="area-tag">Bonita Springs</span>
+    <span class="area-tag">Naples</span>
+    <span class="area-tag">Estero</span>
+    <span class="area-tag">Marco Island</span>
+    <span class="area-tag">Sanibel & Captiva</span>
+    <span class="area-tag">North Fort Myers</span>
+  </div>
+</section>
+
+<footer>
+  © 2026 DM Construction Services LLC | CGC1535031 | 3515 Del Prado Blvd S, Cape Coral, FL 33904
+</footer>
+
+</body>
+</html>
